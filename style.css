@@ -240,20 +240,48 @@ h1 {
   line-height: 1.6;
 }
 
-.love-note {
+.facebook-button {
   width: min(100%, 370px);
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  padding: 17px 20px;
+  min-height: 62px;
+  padding: 10px 17px 10px 11px;
   margin: 0 auto 24px;
-  border: 1px solid rgba(255,255,255,.11);
+  border: 1px solid rgba(137,190,255,.42);
   border-radius: 18px;
-  color: rgba(255,231,244,.62);
-  background: rgba(255,255,255,.055);
-  font-size: 13px;
+  color: white;
+  background: linear-gradient(135deg, rgba(24,119,242,.92), rgba(10,86,185,.92));
+  box-shadow: 0 13px 28px rgba(24,119,242,.23), inset 0 1px rgba(255,255,255,.22);
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease;
 }
 
-.love-note strong { color: #ff80bd; font-size: 15px; }
+.facebook-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 17px 34px rgba(24,119,242,.35), inset 0 1px rgba(255,255,255,.22);
+}
+
+.facebook-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: #1877f2;
+  background: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.facebook-arrow {
+  color: rgba(255,255,255,.8);
+  font-size: 19px;
+}
 
 .replay {
   min-height: 50px;
